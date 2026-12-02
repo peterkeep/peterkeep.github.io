@@ -9,7 +9,7 @@ author: Peter Keep
 mathjax: no
 ---
 
-I spent this past weekend in Philadelphia for the annual conference for the American Mathematics Association for Two Year Colleges (AMATYC). These conferences are the main event for the organization, and serve community college math faculty as well as some high school teachers and other college or university math faculty, especially those in teaching streams focussed on mathematics in the first two years. I've been a member of the organization since I started my career, and this was my 8th conference.
+I spent the weekend before Thanksgiving in Philadelphia for the annual conference for the American Mathematics Association for Two Year Colleges (AMATYC). These conferences are the main event for the organization, and serve community college math faculty as well as some high school teachers and other college or university math faculty, especially those in teaching streams focussed on mathematics in the first two years. I've been a member of the organization since I started my career, and this was my 8th conference.
 
 I want to just type up some of my reflections and notes, both as a record of what happened as well as some personal thoughts and interpretations of the events of the conference. 
 
