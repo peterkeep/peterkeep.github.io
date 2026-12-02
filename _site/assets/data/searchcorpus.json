@@ -1,6 +1,14 @@
 [ 
  
 { 
+"title"    : "Conference Highlights", 
+"desc"     : "Conference Highlights", 
+"category" : "personal, conference", 
+"url"      : "/2026-12-01-conference-highlights/", 
+"date"     : "December  1, 2026" 
+}, 
+ 
+{ 
 "title"    : "Class is Cancelled", 
 "desc"     : "Class is Cancelled", 
 "category" : "personal, teaching", 
